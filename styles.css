@@ -1,0 +1,26 @@
+
+ header {
+    font-family: roboto, sans-serif;
+    color: #E5E7EB;
+    size: 18px;
+    display: flex;
+    width: 100%;
+}
+.nav1 {
+    display: flex;
+    margin-right: 50%;
+    margin-left: 10%;
+}
+.nav2 {
+    display: flex;
+    flex: 1;
+    margin-right: 10%;
+    gap: 20px;
+}
+body {
+    background-color: #1f2937;
+}
+
+.logo {
+    width: 100px;
+}
